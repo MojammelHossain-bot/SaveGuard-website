@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SaveGuard — Block harmful websites, Shorts/Reels addiction, and auto-silence your phone during Salah with GPS & Hanafi prayer times. Built in Bangladesh by Mojammel Hossain." />
+  <meta name="keywords" content="SaveGuard, halal app, DNS shield, reels blocker, shorts blocker, salat auto silent, Mojammel Hossain, Bangladesh" />
+  <meta name="author" content="Mojammel Hossain" />
+  <meta property="og:title" content="SaveGuard - Halal Digital Wellbeing App by Mojammel Hossain" />
+  <meta property="og:description" content="Block harmful websites, Shorts/Reels addiction, and auto-silence your phone during Salah. Free Android app by Mojammel Hossain, Bangladesh." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#071110" />
+  <title>SaveGuard - Halal Digital Wellbeing App by Mojammel Hossain</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@700;800&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="SaveGuard Home">
+        <svg class="brand-shield" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M24 4L41 11V23.5C41 33.4 33.7 41.2 24 44C14.3 41.2 7 33.4 7 23.5V11L24 4Z" fill="#0EC486" stroke="#1CE8A2" stroke-width="2"/>
+          <path d="M16.5 24.5L21.5 29.5L32 18.5" stroke="#062922" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-name">SaveGuard</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#features" data-i18n="nav_features">ফিচার</a>
+        <a href="#how-it-works" data-i18n="nav_how">যেভাবে কাজ করে</a>
+        <a href="#faq" data-i18n="nav_faq">প্রশ্নোত্তর</a>
+        <a href="privacy.html" data-i18n="nav_privacy">প্রাইভেসি</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="lang-btn" id="langToggle" type="button" aria-label="Toggle Language">EN</button>
+        <a href="#download" class="btn btn-sm btn-primary js-download-link" data-i18n="nav_download">ডাউনলোড</a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="badge">
+            <span class="dot"></span>
+            <span data-i18n="hero_badge">বাংলাদেশে তৈরি • সম্পূর্ণ ফ্রি Android অ্যাপ</span>
+          </div>
+          <h1 data-i18n="hero_title">নিরাপদ ইন্টারনেট,<br />রিলস-মুক্ত মন,<br /><span class="accent">নামাজে অটো সাইলেন্ট।</span></h1>
+          <p class="hero-sub" data-i18n="hero_sub">
+            SaveGuard আপনার দরকারি অ্যাপগুলো রেখেই YouTube Shorts, Reels, অশ্লীল ও জুয়ার সাইট ব্লক করে এবং GPS ও হানাফি ওয়াক্ত ধরে নামাজের সময় ফোন নিজেই সাইলেন্ট করে দেয়।
+          </p>
+
+          <div class="hero-cta">
+            <a href="#download" class="btn btn-lg btn-primary js-download-link">
+              <span data-i18n="cta_download">APK ডাউনলোড করুন</span>
+              <span class="version-chip" id="appVersionChip">v1.0.0</span>
+            </a>
+            <a href="#features" class="btn btn-lg btn-ghost" data-i18n="cta_explore">সব ফিচার দেখুন</a>
+          </div>
+
+          <div class="trust-row">
+            <span data-i18n="trust_1">✓ অফলাইন-ফার্স্ট</span>
+            <span data-i18n="trust_2">✓ Android 8.0+</span>
+            <span data-i18n="trust_3">✓ কোনো স্পাইওয়্যার নেই</span>
+            <span data-i18n="trust_4">✓ বাংলা • English • العربية</span>
+          </div>
+        </div>
+
+        <!-- CSS Phone Mockup -->
+        <div class="hero-visual reveal">
+          <div class="phone-frame">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="mock-top">
+                <span class="mock-brand">SaveGuard</span>
+                <span class="mock-pill">● ACTIVE</span>
+              </div>
+
+              <div class="mock-orb-wrap">
+                <div class="mock-orb-ring"></div>
+                <div class="mock-orb">
+                  <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
+                    <path d="M24 6L39 12V23C39 31.8 32.6 38.7 24 41.2C15.4 38.7 9 31.8 9 23V12L24 6Z" fill="#0EC486"/>
+                    <path d="M17 24.5L21.5 29L31.5 18.5" stroke="#062922" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div class="mock-status-title" data-i18n="mock_protected">সুরক্ষা চালু আছে</div>
+                <div class="mock-status-sub">DNS: 10.0.0.2 → 1.1.1.3</div>
+              </div>
+
+              <div class="mock-card">
+                <div class="mock-card-row">
+                  <span data-i18n="mock_salat_title">পরবর্তী নামাজ (Hanafi)</span>
+                  <span class="mock-accent">03:46 PM</span>
+                </div>
+                <div class="mock-card-sub" data-i18n="mock_salat_sub">Dhaka • ৩০ দিনের সূচি অফলাইনে সেভ</div>
+              </div>
+
+              <div class="mock-stats">
+                <div class="mock-stat">
+                  <strong class="mock-num">128</strong>
+                  <span data-i18n="mock_blocked">আজ ব্লক</span>
+                </div>
+                <div class="mock-stat">
+                  <strong class="mock-num accent-sky">100K+</strong>
+                  <span data-i18n="mock_domains">ডোমেইন</span>
+                </div>
+                <div class="mock-stat">
+                  <strong class="mock-num accent-gold">5/5</strong>
+                  <span data-i18n="mock_guards">গার্ড</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlights Strip -->
+    <section class="highlights">
+      <div class="container strip-grid">
+        <div class="strip-item reveal">
+          <strong>10.0.0.2/32</strong>
+          <span data-i18n="strip_1">নেট ধীর না করেই শুধু DNS ফিল্টার</span>
+        </div>
+        <div class="strip-item reveal">
+          <strong>100,000+</strong>
+          <span data-i18n="strip_2">অশ্লীল ও জুয়ার ডোমেইন লিস্ট</span>
+        </div>
+        <div class="strip-item reveal">
+          <strong>30 Days</strong>
+          <span data-i18n="strip_3">অফলাইন নামাজের সূচি ক্যাশ</span>
+        </div>
+        <div class="strip-item reveal">
+          <strong>60 FPS</strong>
+          <span data-i18n="strip_4">১২টি প্রিমিয়াম স্মুথ অ্যানিমেশন</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="feat_eyebrow">শক্তিশালী সুরক্ষা স্তর</span>
+          <h2 data-i18n="feat_title">এক অ্যাপেই নিরাপদ ফোন ও শান্তির জীবন</h2>
+          <p data-i18n="feat_sub">কোনো রুট বা জটিল সেটআপ ছাড়াই পরিবারের সবাই ব্যবহার করতে পারবেন।</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card reveal">
+            <div class="card-icon icon-emerald">🛡️</div>
+            <h3 data-i18n="f1_title">DNS ও Safe Internet শিল্ড</h3>
+            <p data-i18n="f1_desc">Cloudflare Family (1.1.1.3) ও 0.0.0.0 ব্লক রেসপন্সে অশ্লীল, জুয়া, ম্যালওয়্যার ও ফিশিং সাইট খোলার আগেই আটকায়। SafeSearch ও YouTube Restricted Mode সহ।</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon icon-coral">🎬</div>
+            <h3 data-i18n="f2_title">Shorts, Reels ও TikTok ব্লকার</h3>
+            <p data-i18n="f2_desc">YouTube বা Facebook ডিলিট না করেই শুধু আসক্তি সৃষ্টিকারী Shorts, Reels, TikTok/Lite, WhatsApp Status ও Telegram Search বন্ধ রাখুন।</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon icon-gold">🕌</div>
+            <h3 data-i18n="f3_title">স্মার্ট নামাজ অটো-সাইলেন্ট</h3>
+            <p data-i18n="f3_desc">GPS বা বাংলাদেশের ৮ বিভাগীয় শহর অনুযায়ী Aladhan API ও Hanafi আসর ওয়াক্ত। Priority DND, Total Silent বা Vibrate মোড এবং ৫/১০/১৫ মি. প্রি-রিমাইন্ডার।</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon icon-sky">🌐</div>
+            <h3 data-i18n="f4_title">ব্রাউজার URL ও DoH বাইপাস গার্ড</h3>
+            <p data-i18n="f4_desc">Chrome, Firefox, Brave, Edge-এ ঝুঁকিপূর্ণ সার্চ শব্দ (xnxx, porn ইত্যাদি) শনাক্ত করে ব্লক করে এবং DoH বাইপাস বন্ধ রাখে।</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon icon-violet">⌨️</div>
+            <h3 data-i18n="f5_title">Safe Ridmik কিবোর্ড + AI</h3>
+            <p data-i18n="f5_desc">অভ্র ফোনেটিক, জাতীয়, প্রভাত ও আরবি কিবোর্ডের সাথে বাংলা/ইংরেজি/আরবি অশ্লীল শব্দ ফিল্টার ও ইনলাইন ক্যালকুলেটর।</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon icon-teal">🔒</div>
+            <h3 data-i18n="f6_title">Anti-Uninstall ও Parent Lock</h3>
+            <p data-i18n="f6_desc">PBKDF2 PIN লক, ওয়েট-টাইম কুলডাউন, Device Admin ও Private DNS লক — যাতে কেউ সহজে সুরক্ষা বন্ধ বা আনইনস্টল করতে না পারে।</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section section-alt" id="how-it-works">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="how_eyebrow">মাত্র ২ মিনিটে সেটআপ</span>
+          <h2 data-i18n="how_title">কীভাবে ব্যবহার করবেন?</h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card reveal">
+            <div class="step-num">01</div>
+            <h3 data-i18n="s1_title">APK ডাউনলোড ও ইনস্টল</h3>
+            <p data-i18n="s1_desc">নিচের বাটন থেকে সর্বশেষ SaveGuard APK ডাউনলোড করে আপনার Android (8.0+) ফোনে ইনস্টল করুন।</p>
+          </div>
+          <div class="step-card reveal">
+            <div class="step-num">02</div>
+            <h3 data-i18n="s2_title">পারমিশন চালু করুন</h3>
+            <p data-i18n="s2_desc">অ্যাপের গাইড অনুযায়ী Local VPN, Accessibility ও Do Not Disturb পারমিশন দিন (সবকিছু লোকালে কাজ করে)।</p>
+          </div>
+          <div class="step-card reveal">
+            <div class="step-num">03</div>
+            <h3 data-i18n="s3_title">সুরক্ষা ও নামাজ সেট করুন</h3>
+            <p data-i18n="s3_desc">Sync 100K+ চাপুন, GPS লোকেশন দিন এবং নিশ্চিন্তে নিরাপদ ডিজিটাল জীবন শুরু করুন।</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container faq-wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2 data-i18n="faq_title">সাধারণ প্রশ্নোত্তর</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item reveal">
+            <summary data-i18n="q1">SaveGuard ব্যবহার করলে কি ইন্টারনেট ধীর হয়ে যাবে?</summary>
+            <p data-i18n="a1">না। SaveGuard পুরো ইন্টারনেট (0.0.0.0/0) VPN দিয়ে ঘোরায় না—শুধু ডোমেইন নাম চেক করতে ডামি DNS IP (10.0.0.2/32) রাউট করে। তাই স্পিড স্বাভাবিক থাকে।</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary data-i18n="q2">আমার ব্যক্তিগত মেসেজ বা পাসওয়ার্ড কি সার্ভারে যায়?</summary>
+            <p data-i18n="a2">একেবারেই না। সব ব্লকিং, অ্যাপ লগ ও নামাজের সময় আপনার ফোনেই (লোকালে) থাকে। Cloud Sync ঐচ্ছিক এবং তাতেও কোনো PIN বা API key আপলোড হয় না।</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary data-i18n="q3">ইন্টারনেট না থাকলেও কি নামাজের সময় সাইলেন্ট হবে?</summary>
+            <p data-i18n="a3">হ্যাঁ। একবার Aladhan API থেকে মাসের সূচি লোড হলে পুরো ৩০ দিনের ডেটা SQLite-এ সেভ থাকে। আর ইন্টারনেট না থাকলে বিল্ট-ইন অফলাইন হিসাব কাজ করে।</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary data-i18n="q4">বাংলাদেশের জন্য কি হানাফি আসর ওয়াক্ত দেওয়া আছে?</summary>
+            <p data-i18n="a4">হ্যাঁ। ডিফল্ট হিসেবে Karachi মেথড (method=1) ও হানাফি মাজহাব (school=1) সেট করা আছে। চাইলে সেটিংস থেকে শাফেয়িও বেছে নেওয়া যাবে।</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download Section -->
+    <section class="section" id="download">
+      <div class="container">
+        <div class="download-banner reveal">
+          <h2 data-i18n="dl_title">আজই আপনার ফোনকে নিরাপদ করুন</h2>
+          <p data-i18n="dl_sub">সম্পূর্ণ ফ্রি • নিয়মিত আপডেট • ডেভেলপার: মোজাম্মেল হোসেন (বাংলাদেশ)</p>
+          <div class="hero-cta center-cta">
+            <a href="#" class="btn btn-lg btn-dark js-download-link" id="mainDownloadBtn">
+              <span data-i18n="dl_btn">সর্বশেষ APK ডাউনলোড করুন</span>
+              <span class="version-chip dark-chip" id="dlVersionLabel">v1.0.0</span>
+            </a>
+            <a href="#" class="btn btn-lg btn-outline-dark" id="githubRepoBtn" target="_blank" rel="noopener noreferrer">
+              GitHub Releases
+            </a>
+          </div>
+          <p class="dl-note" data-i18n="dl_note">Android 8.0 বা তার উপরের সব ফোনে চলবে • ইনস্টল করার সময় "Unknown apps" অনুমতি দিতে হতে পারে।</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand footer-brand">
+          <span class="brand-name">SaveGuard</span>
+        </div>
+        <p class="footer-copy">© <span id="year">2026</span> SaveGuard • Developed by <strong>Mojammel Hossain</strong> (Bangladesh)</p>
+      </div>
+      <div class="footer-links">
+        <a href="privacy.html" data-i18n="nav_privacy">প্রাইভেসি পলিসি</a>
+        <a href="terms.html" data-i18n="nav_terms">ব্যবহারের শর্তাবলি</a>
+        <a href="#download" data-i18n="nav_download">ডাউনলোড</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

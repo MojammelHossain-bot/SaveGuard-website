@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SaveGuard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@700;800&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <svg class="brand-shield" viewBox="0 0 48 48" fill="none">
+          <path d="M24 4L41 11V23.5C41 33.4 33.7 41.2 24 44C14.3 41.2 7 33.4 7 23.5V11L24 4Z" fill="#0EC486" stroke="#1CE8A2" stroke-width="2"/>
+          <path d="M16.5 24.5L21.5 29.5L32 18.5" stroke="#062922" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-name">SaveGuard</span>
+      </a>
+      <div class="nav-actions">
+        <a href="index.html" class="btn btn-sm btn-ghost">← Back Home</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="legal-page">
+    <div class="container">
+      <div class="legal-card">
+        <h1>Privacy Policy</h1>
+        <p class="legal-meta">Last updated: December 27, 2026 • Developer: Mojammel Hossain (Bangladesh)</p>
+
+        <p>SaveGuard ("we", "our", "the app") is a local-first digital wellbeing, DNS safety, and Salat auto-silence app for Android. Your privacy is fundamental to our design.</p>
+
+        <h2>1. Permissions & How They Are Used</h2>
+        <ul>
+          <li><strong>Android VpnService:</strong> Used strictly on-device to route DNS queries through a dummy local IP (<code>10.0.0.2/32</code>) and block harmful domains (adult, gambling, malware, phishing). Normal internet traffic is not routed through any external VPN server.</li>
+          <li><strong>AccessibilityService:</strong> Used strictly on-device when enabled to block user-selected distracting apps, Shorts/Reels feeds, restricted browser URLs/keywords, and unauthorized uninstall attempts. We do <strong>not</strong> collect, transmit, or sell personal messages, passwords, or screen contents.</li>
+          <li><strong>Coarse Location (<code>ACCESS_COARSE_LOCATION</code>):</strong> Optional. Used only when you tap "Use GPS" to fetch accurate monthly prayer times for your area from the free Aladhan Prayer Times API. Location is stored locally on your device.</li>
+          <li><strong>Usage Stats & Do Not Disturb Policy:</strong> Used locally for daily app time limits and automatic phone silencing during prayer times.</li>
+        </ul>
+
+        <h2>2. Data Storage & Optional Cloud Sync</h2>
+        <p>Block logs, habits, prayer caches, PIN hashes (PBKDF2), and preferences stay on your device. Sensitive API keys (if provided by the user) are encrypted via Android Keystore AES-256-GCM. If you voluntarily sign in with Firebase Auth and enable Cloud Sync, only your non-secret policy settings are stored in your private Firestore path (<code>/users/{uid}/policy/current</code>).</p>
+
+        <h2>3. Third-Party Services</h2>
+        <p>SaveGuard may interact with the following services depending on features you enable:</p>
+        <ul>
+          <li><strong>Aladhan Prayer Times API</strong> — fetches monthly prayer schedules using approximate coordinates.</li>
+          <li><strong>Firebase Authentication, Firestore & Crashlytics</strong> — optional account sync and anonymous crash diagnostics.</li>
+          <li><strong>Unity Ads</strong> — optional ad support using Android Advertising ID (<code>AD_ID</code>), subject to Unity's privacy policy.</li>
+        </ul>
+
+        <h2>4. Contact</h2>
+        <p>If you have any privacy questions or deletion requests, please contact developer <strong>Mojammel Hossain</strong> at: <a class="accent-link" href="mailto:support@saveguard.app">support@saveguard.app</a> (update this email inside <code>privacy.html</code> before publishing).</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2026 SaveGuard • Mojammel Hossain</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="terms.html">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
