@@ -1,0 +1,43 @@
+name: Unzip website
+on:
+  workflow_dispatch:
+  push:
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract website
+        run: |
+          python3 << 'PY'
+          import zipfile, os, shutil, pathlib
+          z='SaveGuard-website-pages.zip'
+          if os.path.exists(z):
+              out=pathlib.Path('/tmp/site')
+              out.mkdir(parents=True, exist_ok=True)
+              zipfile.ZipFile(z).extractall(out)
+              entries=list(out.iterdir())
+              if not (out/'index.html').exists() and len(entries)==1 and entries[0].is_dir():
+                  inner=entries[0]
+                  for p in list(inner.iterdir()):
+                      shutil.move(str(p), str(out/p.name))
+                  inner.rmdir()
+              for p in out.iterdir():
+                  dest=pathlib.Path(p.name)
+                  if p.is_dir():
+                      shutil.copytree(p, dest, dirs_exist_ok=True)
+                  else:
+                      shutil.copy2(p, dest)
+              os.remove(z)
+          wf=pathlib.Path('.github/workflows/unzip.yml')
+          if wf.exists():
+              wf.unlink()
+          PY
+          ls -la
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Extract website files for GitHub Pages" || echo "nothing to commit"
+          git push
